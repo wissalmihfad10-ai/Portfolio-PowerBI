@@ -23,6 +23,7 @@ Piloter l'activité de crédit immobilier d'un réseau bancaire régional : suiv
 📚 *Projet de montée en compétences basé sur le cas d'étude « Crédit Breton » du cours OpenClassrooms [« Réalisez des dashboards avec Power BI »](https://openclassrooms.com/fr/courses/7110891-realisez-des-dashboards-avec-power-bi).*
 
 👉 [Voir le projet](Projet-1-B-Finances) · 📘 [Rapport PDF](Projet-1-B-Finances/BFinancesDoc.pdf) 
+
 ---
 
 ## Projet 2 : GlobalTech, performance du support client
