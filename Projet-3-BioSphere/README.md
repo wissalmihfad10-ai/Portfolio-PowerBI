@@ -22,7 +22,7 @@ Pour répondre à ce défi, la solution décisionnelle a été conçue autour de
 3. **Analyse et segmentation du portefeuille clients :** Mesurer le niveau d'engagement de la base (clients actifs vs inscrits), suivre l'évolution des paniers moyens et identifier la dispersion des achats ainsi que la contribution des marchés géographiques clés (comme la Chine ou la Suède).
 
 ## 📊 Chiffres clés
-- 1 536 unités vendues · 🧾 522 commandes · 🏭 20 fournisseurs
+- 1 536 unités vendues · 522 commandes · 20 fournisseurs
 - 75 095 € de chiffre d'affaires
 - 188 clients actifs sur 200 clients enregistrés
 - Panier moyen par client : 399 €
