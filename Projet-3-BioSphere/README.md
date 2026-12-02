@@ -2,7 +2,7 @@
 
 Dashboard Power BI de suivi d'une activité internationale de distribution de produits botaniques (E-commerce et Retail) : performance commerciale, supply chain et portefeuille clients (2023 à 2024).
 
-> 📚 **Projet d'apprentissage** réalisé pour consolider mes compétences Power BI. Le jeu de données d'entraînement provient du cours LinkedIn Learning [« L'essentiel de Power BI »](https://www.linkedin.com/learning/l-essentiel-de-power-bi-2024).
+> **Projet d'apprentissage** réalisé pour consolider mes compétences Power BI. Le jeu de données d'entraînement provient du cours LinkedIn Learning [« L'essentiel de Power BI »](https://www.linkedin.com/learning/l-essentiel-de-power-bi-2024).
 
 ## 🎯 Contexte et objectifs
 La direction souhaitait sortir des rapports statiques Excel pour disposer d'un pilotage centralisé et interactif. Le dashboard s'articule autour de trois piliers :
@@ -22,10 +22,10 @@ Pour répondre à ce défi, la solution décisionnelle a été conçue autour de
 3. **Analyse et segmentation du portefeuille clients :** Mesurer le niveau d'engagement de la base (clients actifs vs inscrits), suivre l'évolution des paniers moyens et identifier la dispersion des achats ainsi que la contribution des marchés géographiques clés (comme la Chine ou la Suède).
 
 ## 📊 Chiffres clés
-- 📦 1 536 unités vendues · 🧾 522 commandes · 🏭 20 fournisseurs
-- 💶 75 095 € de chiffre d'affaires
-- 👤 188 clients actifs sur 200 clients enregistrés
-- 🛒 Panier moyen par client : 399 €
+- 1 536 unités vendues · 🧾 522 commandes · 🏭 20 fournisseurs
+- 75 095 € de chiffre d'affaires
+- 188 clients actifs sur 200 clients enregistrés
+- Panier moyen par client : 399 €
 
 ## 🖇️ Ce que j'ai réalisé
 - **Power Query** : normalisation des types, nettoyage de la casse et des espaces, masquage des clés techniques dans la vue rapport.
@@ -62,7 +62,7 @@ Pour répondre à ce défi, la solution décisionnelle a été conçue autour de
 
 ## 📘 Documentation complète
 Le rapport détaillé (modèle, formules DAX, analyse page par page, choix de design et d'interactions) est disponible ici :
-👉 [Rapport de projet (PDF)](BioSphereAnalyticsDoc.pdf)
+[Rapport de projet (PDF)](BioSphereAnalyticsDoc.pdf)
 
 ## 📁 Fichier Excel
 - [Données de ventes (Excel)](04_01_ventes.xlsx)
