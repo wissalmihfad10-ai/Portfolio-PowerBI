@@ -63,10 +63,5 @@ Pour répondre à ce défi, la solution décisionnelle a été conçue autour de
 Le rapport détaillé (modèle, dictionnaire des mesures DAX, analyse page par page, scénarios d'interaction) est disponible ici :
 👉 [Rapport d'analyse (PDF)](GlobalTechDoc.pdf)
 
-## Fichiers
-- [Tickets de support (CSV)](customer_support_tickets.csv)
-- [Clients (CSV)](DimClients.csv)
-- [Agents (CSV)](DimAgents.csv)
-
 ## Outils
 Power BI Desktop · DAX · Power Query
