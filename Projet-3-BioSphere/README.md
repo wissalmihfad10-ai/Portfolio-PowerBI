@@ -64,8 +64,7 @@ Pour répondre à ce défi, la solution décisionnelle a été conçue autour de
 Le rapport détaillé (modèle, formules DAX, analyse page par page, choix de design et d'interactions) est disponible ici :
 👉 [Rapport de projet (PDF)](BioSphereAnalyticsDoc.pdf)
 
-## 📁 Fichiers
-- [Rapport Power BI (.pbix)](RapportBioSphere.pbix)
+## 📁 Fichier Excel
 - [Données de ventes (Excel)](04_01_ventes.xlsx)
 
 ## 🧰 Outils
