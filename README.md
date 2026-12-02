@@ -11,10 +11,10 @@ Chaque projet contient un README détaillé, des captures du dashboard, les donn
 
 [![Dashboard B-Finances](Projet-1-B-Finances/Images/page1-Accueil.png)](Projet-1-B-Finances)
 
-### 🎯 Objectif
+### Objectif
 Piloter l'activité de crédit immobilier d'un réseau bancaire régional : suivre les demandes de prêt, comparer les agences et surveiller le risque du portefeuille.
 
-### 🛠️ Compétences et réalisations
+### Compétences et réalisations
 * **Power Query** : nettoyage, structuration et fusion des tables sources.
 * **Modélisation** : modèle en étoile (table de faits, dimensions Agences, Clients et Calendrier).
 * **DAX** : taux d'acceptation, montant prêté, montant en risque, taux de vigilance, scoring emprunteur.
@@ -31,13 +31,13 @@ Piloter l'activité de crédit immobilier d'un réseau bancaire régional : suiv
 
 [![Dashboard GlobalTech](Projet-2-GlobalTech/Images/page1-vue-densemble.png)](Projet-2-GlobalTech)
 
-### 🎯 Objectif
+### Objectif
 Centraliser et analyser les tickets d'un service support pour transformer des données cloisonnées en leviers d'action :
 * **Pilotage global** : vision consolidée des volumes et anticipation des pics d'activité.
 * **Performance opérationnelle** : délais de réponse, taux de résolution et satisfaction par équipe.
 * **Comportement client** : satisfaction (CSAT) et récurrence selon les produits, les canaux et les profils.
 
-### 🛠️ Compétences et réalisations
+### Compétences et réalisations
 * **Power Query** : connexion, nettoyage et transformation du jeu de données.
 * **Modélisation** : modèle en étoile (Tickets, Clients, Agents, Calendrier, RefPriorités).
 * **DAX** : taux de résolution, satisfaction moyenne, délai de réponse moyen, taux de récurrence client.
@@ -54,13 +54,13 @@ Centraliser et analyser les tickets d'un service support pour transformer des do
 
 [![Dashboard BioSphere](Projet-3-BioSphere/Images/page1-accueil.png)](Projet-3-BioSphere)
 
-### 🎯 Objectif
+### Objectif
 S'affranchir des rapports statiques Excel avec une vision à 360° articulée autour de trois piliers :
 * **Performance commerciale** : suivi du chiffre d'affaires (75 K€), saisonnalité et produits leaders.
 * **Supply chain** : suivi des expéditions et des volumes (1 536 unités vendues).
 * **Portefeuille clients** : engagement de la base (200 clients enregistrés, 188 actifs).
 
-### 🛠️ Compétences et réalisations
+### Compétences et réalisations
 * **Power Query** : centralisation, nettoyage et structuration des données.
 * **Modélisation** : modèle en étoile avec table Calendrier (relations active et inactive).
 * **DAX** : chiffre d'affaires, quantités, clients actifs, panier moyen et écart de panier.
