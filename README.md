@@ -22,8 +22,7 @@ Piloter l'activité de crédit immobilier d'un réseau bancaire régional : suiv
 
 📚 *Projet de montée en compétences basé sur le cas d'étude « Crédit Breton » du cours OpenClassrooms [« Réalisez des dashboards avec Power BI »](https://openclassrooms.com/fr/courses/7110891-realisez-des-dashboards-avec-power-bi).*
 
-👉 [Voir le projet](Projet-1-B-Finances) · 📘 [Rapport PDF](Projet-1-B-Finances/BFinancesDoc.pdf) · 📈 [Fichier .pbix](Projet-1-B-Finances/RapportBFinances.pbix)
-
+👉 [Voir le projet](Projet-1-B-Finances) · 📘 [Rapport PDF](Projet-1-B-Finances/BFinancesDoc.pdf) 
 ---
 
 ## Projet 2 : GlobalTech, performance du support client
@@ -45,7 +44,7 @@ Centraliser et analyser les tickets d'un service support pour transformer des do
 
 📚 *Données : [Customer Support Ticket Dataset](https://kaggle.com/datasets/suraj520/customer-support-ticket-dataset) (Kaggle).*
 
-👉 [Voir le projet](Projet-2-GlobalTech) · 📘 [Rapport PDF](Projet-2-GlobalTech/GlobalTechDoc.pdf) · 📈 [Fichier .pbix](Projet-2-GlobalTech/RapportGlobalTech.pbix)
+👉 [Voir le projet](Projet-2-GlobalTech) · 📘 [Rapport PDF](Projet-2-GlobalTech/GlobalTechDoc.pdf) 
 
 ---
 
@@ -68,7 +67,7 @@ S'affranchir des rapports statiques Excel avec une vision à 360° articulée au
 
 📚 *Données d'exercice du cours LinkedIn Learning [« L'essentiel de Power BI »](https://www.linkedin.com/learning/l-essentiel-de-power-bi-2024).*
 
-👉 [Voir le projet](Projet-3-BioSphere) · 📘 [Rapport PDF](Projet-3-BioSphere/BioSphereAnalyticsDoc.pdf) · 📈 [Fichier .pbix](Projet-3-BioSphere/RapportBioSphere.pbix)
+👉 [Voir le projet](Projet-3-BioSphere) · 📘 [Rapport PDF](Projet-3-BioSphere/BioSphereAnalyticsDoc.pdf) 
 
 ---
 
