@@ -65,8 +65,5 @@ Le rapport détaillé (modèle, formules DAX, analyse page par page, choix de de
 
 👉[Rapport de projet (PDF)](BioSphereAnalyticsDoc.pdf)
 
-## Fichier Excel
-- [Données de ventes (Excel)](04_01_ventes.xlsx)
-
 ## Outils
 Power BI Desktop · DAX · Power Query · Excel
