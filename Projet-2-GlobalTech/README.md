@@ -64,7 +64,6 @@ Le rapport détaillé (modèle, dictionnaire des mesures DAX, analyse page par p
 👉 [Rapport d'analyse (PDF)](GlobalTechDoc.pdf)
 
 ## 📁 Fichiers
-- [Rapport Power BI (.pbix)](RapportGlobalTech.pbix)
 - [Tickets de support (CSV)](customer_support_tickets.csv)
 - [Clients (CSV)](DimClients.csv)
 - [Agents (CSV)](DimAgents.csv)
