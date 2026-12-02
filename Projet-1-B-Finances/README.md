@@ -64,8 +64,7 @@ Pour répondre à ce défi, la solution décisionnelle a été conçue autour de
 Le rapport détaillé (modèle, dictionnaire des mesures DAX, analyse page par page, scénarios d'utilisation, perspectives) est disponible ici :
 👉 [Rapport d'activité (PDF)](BFinancesDoc.pdf)
 
-## 📁 Fichiers
-- [Rapport Power BI (.pbix)](RapportBFinances.pbix)
+## 📁 Fichier Excel
 - [Données (Excel)](DataCB.xlsx)
 
 ## 🧰 Outils
